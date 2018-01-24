@@ -2,4 +2,5 @@
 * [jqwik - Property-Based Testing in Java](http://jqwik.net/)
 * [Evolutionary Design slides by Adi](https://de.slideshare.net/adibolb/evolutionary-design-inductive-and-deductive-paris-nooct-2017)
 * [Type driven testing by Simon Peyton Jones](https://www.scribd.com/document/8972682/Type-driven-testing-in-Haskell-slides)
+* [What is a monad - stackoverflow](https://stackoverflow.com/questions/44965/what-is-a-monad/194207)
 * [Free Monads Are Simple](https://underscore.io/blog/posts/2015/04/14/free-monads-are-simple.html)
