@@ -1,0 +1,7 @@
+* Answer to Java 8 (Hans)
+*  I learned sth (Gregor)
+* I coded kind of FP (Peter)
+* List of principles of Emergence Design (Adi)
+* Leaving comfort zone (Görge)
+* Want to have another one (Johannes)
+* Gain _1_ unexpected insight (Dierk)
