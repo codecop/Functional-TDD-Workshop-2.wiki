@@ -1,19 +1,22 @@
 # Overall
-* Tue-Wed 10:00 ~ 18:00
-* Thu 09:30 ~ 15:30 (final retro 14:30)
+* Tue-Thu 10:00 ~ 18:00
 
 # Day 1
 * [[Set Expectations|Expectations]]
 * [[Topic 1 Functional TDD]]
 * Lunch
 * [[Topic 2 Emergent Design in FP (Mars Rover)]]
-* [Salmbräu](http://www.salmbraeu.com/home/)
 
 # Day 2
 * [[Retro Day 1]]
 * [[Topic 3 Free Monads]]
-* Lunch: Pizzeria (non-smoking)
+* Lunch
 * [[Topic 4 Design Comparison (Balanced Parentheses)]]
 * [[Topic 5 Integrated Shrinking in PBT]]
 * [[Retro Day 2]]
-* leave ~18:00 for [Café Prückl](http://www.prueckel.at) (U3)
+
+# Day 3
+* [[Topic 6 Evolutionary Design (Rock Paper Scissors)|Topic 6 Evolutionary Design]]
+* Lunch
+* [[Topic 6 Evolutionary Design]]
+* [[Final Retro]]
