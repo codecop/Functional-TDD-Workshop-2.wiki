@@ -4,4 +4,4 @@
 
 # Day 2
 * Pizzeria (non-smoking) for lunch
-* leave ~18:00 for Café Prückl (U3)
+* leave ~18:00 for [Café Prückl](http://www.prueckel.at) (U3)
