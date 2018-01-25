@@ -4,7 +4,7 @@
 ##Focus on problem not on the solution
 
 → Problem → Solution → Implementation
-→ Problem → Modeling → Solution 
+→ Problem → Modelling → Solution 
 
 ##Solutions
 1. Instinct
