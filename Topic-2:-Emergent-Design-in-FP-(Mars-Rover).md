@@ -14,6 +14,9 @@ Notes during coding (taken from code)
 * Johannes wants to bring in all domain terms early, so we have less restructuring later.
 * Dierk likes to have little code working because if it is tested we can change it easily.
 * I can always add more arguments and use currying
+* Frege solution: https://github.com/Dierk/fregeTutorial/blob/492366f6e2a9722b7325780b86f60973a24be351/src/main/frege/MarsRover.fr
+ and test:
+https://github.com/Dierk/fregeTutorial/blob/492366f6e2a9722b7325780b86f60973a24be351/src/test/frege/MarsRoverTest.fr#L19
 
 Retro
 * Refactoring to add parameters: expanding list to the left and wrapping it
