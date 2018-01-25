@@ -4,16 +4,16 @@
 
 # Day 1
 * [[Set Expectations|Expectations]]
-* [[Topic: Functional TDD]]
+* [[Topic 1: Functional TDD]]
 * Lunch
-* [[Topic: Kata Mars Rover: Emergent Design in FP]]
+* [[Topic 2: Emergent Design in FP (Mars Rover)]]
 * [Salmbräu](http://www.salmbraeu.com/home/)
 
 # Day 2
 * [[Retro Day 1]]
-* [[Topic: Free Monads]]
+* [[Topic 3: Free Monads]]
 * Lunch: Pizzeria (non-smoking)
-* [[Topic: Design Study]]
-* [[Topic: Integrated Shrinking in PBT]]
+* [[Topic 4: Design Comparison (Balanced Parentheses)]]
+* [[Topic 5: Integrated Shrinking in PBT]]
 * [[Retro Day 2]]
 * leave ~18:00 for [Café Prückl](http://www.prueckel.at) (U3)
