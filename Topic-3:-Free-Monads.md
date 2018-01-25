@@ -4,7 +4,7 @@
 * [“Free Moands Are Simple” blog post by Noel Welsh ](https://underscore.io/blog/posts/2015/04/14/free-monads-are-simple.html)
 * [What is a monad - stackoverflow](https://stackoverflow.com/questions/44965/what-is-a-monad/194207)
 
-What is a free monad?
+What is a free monad (coppied from the blog "Free Moands Are Simple"?
 > We have talked about monads and interpreters. I said the free monad is just the combination of the two. Concretely this > > means the free monad provides:
 > an AST to express monadic operations;
 > an API to write interpreters that give meaning to this AST.
