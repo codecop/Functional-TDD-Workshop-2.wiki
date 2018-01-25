@@ -8,6 +8,6 @@ What is a monad (copied from stackoverflow)?
 >  The common theme is that the monad chains operations in some specific, useful way.
 
 What is a free monad (copied from the blog "Free Moands Are Simple"?
-> We have talked about monads and interpreters. I said the free monad is just the combination of the two. Concretely this > > means the free monad provides:
+> We have talked about monads and interpreters. I said the free monad is just the combination of the two. Concretely this means the free monad provides:
 > an AST to express monadic operations;
 > an API to write interpreters that give meaning to this AST.
