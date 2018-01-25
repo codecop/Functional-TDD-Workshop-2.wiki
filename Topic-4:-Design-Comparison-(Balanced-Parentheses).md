@@ -9,3 +9,4 @@ Notes
 * monoidal is a building block, we look for that like when you learn a new design pattern.
 * naming: use single character name only when used on same line
 * balanced parens kata solutions in purescript: https://gist.github.com/Dierk/2cfbb9d42c1d142a3c822ae9c36bd92a
+* Frege test: https://github.com/Dierk/fregeTutorial/blob/492366f6e2a9722b7325780b86f60973a24be351/src/test/frege/BalancedParenthesesTest.fr
