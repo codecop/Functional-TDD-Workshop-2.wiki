@@ -9,4 +9,4 @@
 * [German Lesson II](https://www.youtube.com/watch?v=TzPULn5WPmk)
 * [Regex HTML](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags#1732454)
 * [Logitech Spotlight](http://amzn.to/2E5RlG5)
-* Jim Weirich VIM refactorings for FP
+* [Jim Weirich VIM refactorings for FP](https://youtu.be/rDxUU8OepQQ?t=998)
