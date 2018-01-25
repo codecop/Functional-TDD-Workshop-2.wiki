@@ -4,3 +4,11 @@
 * [Type driven testing by Simon Peyton Jones](https://www.scribd.com/document/8972682/Type-driven-testing-in-Haskell-slides)
 * [What is a monad - stackoverflow](https://stackoverflow.com/questions/44965/what-is-a-monad/194207)
 * [Free Monads Are Simple](https://underscore.io/blog/posts/2015/04/14/free-monads-are-simple.html)
+* [“Dead-Simple Dependency Injection” by Rúnar Óli Bjarnason](https://www.youtube.com/watch?v=ZasXwtTRkio)
+* [Gregors blog post “Refactoring towards a transaction monad”](https://gtrefs.github.io/code/refactoring-towards-a-transaction-monad/)
+* [“Free Moands Are Simple” blog post by Noel Welsh ](https://underscore.io/blog/posts/2015/04/14/free-monads-are-simple.html)
+* [German Lesson I](https://www.youtube.com/watch?v=GWgisTPKCdk)
+* [German Lesson II](https://www.youtube.com/watch?v=TzPULn5WPmk)
+* [Regex HTML](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags#1732454)
+* [Logitech Spotlight](http://amzn.to/2E5RlG5)
+* Jim Weirich VIM refactorings for FP
