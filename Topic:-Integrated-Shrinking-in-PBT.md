@@ -1,0 +1,1 @@
+*[Integrated Shrinking in JQwick](http://johanneslink.net/downloads/PropertyTesting-Wjax2017.pdf#page=19)
