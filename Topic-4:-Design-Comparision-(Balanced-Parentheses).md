@@ -1,3 +1,5 @@
 * Will the emergent design be the same as the front up FP design?
 * Balanced Parentheses Kata
+* TDD using Haskell (Dierk's machine)
+* reference solution from Dierk using monoidal parser
 * Conclusion: If you know a certain pattern, it is more likely you test drive the solution following that pattern
