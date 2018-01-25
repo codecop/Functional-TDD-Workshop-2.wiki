@@ -1,10 +1,13 @@
 * [Gregors blog post “Refactoring towards a transaction monad”](https://gtrefs.github.io/code/refactoring-towards-a-transaction-monad/)
 * Vavr blog about Option monad -> TODO: Ask Gregor!
 * [“Dead-Simple Dependency Injection” presentation by Rúnar Óli Bjarnason](https://www.youtube.com/watch?v=ZasXwtTRkio)
-* [“Free Moands Are Simple” blog post by Noel Welsh ](https://underscore.io/blog/posts/2015/04/14/free-monads-are-simple.html)
 * [What is a monad - stackoverflow](https://stackoverflow.com/questions/44965/what-is-a-monad/194207)
+* [“Free Moands Are Simple” blog post by Noel Welsh ](https://underscore.io/blog/posts/2015/04/14/free-monads-are-simple.html)
 
-What is a free monad (coppied from the blog "Free Moands Are Simple"?
+What is a monad (copied from stackoverflow)?
+>  The common theme is that the monad chains operations in some specific, useful way.
+
+What is a free monad (copied from the blog "Free Moands Are Simple"?
 > We have talked about monads and interpreters. I said the free monad is just the combination of the two. Concretely this > > means the free monad provides:
 > an AST to express monadic operations;
 > an API to write interpreters that give meaning to this AST.
