@@ -1,3 +1,4 @@
+Question: What is free Monad?
 * [Gregors blog post “Refactoring towards a transaction monad”](https://gtrefs.github.io/code/refactoring-towards-a-transaction-monad/)
 * [How Optional breaks the monad laws and why it matters](https://www.sitepoint.com/how-optional-breaks-the-monad-laws-and-why-it-matters/)
 * [“Dead-Simple Dependency Injection” presentation by Rúnar Óli Bjarnason](https://www.youtube.com/watch?v=ZasXwtTRkio)
@@ -9,5 +10,5 @@ What is a monad (copied from stackoverflow)?
 
 What is a free monad (copied from the blog "Free Moands Are Simple"?
 > We have talked about monads and interpreters. I said the free monad is just the combination of the two. Concretely this means the free monad provides:
-> an AST to express monadic operations;
-> an API to write interpreters that give meaning to this AST.
+> * an AST to express monadic operations;
+> * an API to write interpreters that give meaning to this AST.
