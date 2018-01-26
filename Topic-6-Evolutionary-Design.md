@@ -1,6 +1,7 @@
 # Evolutionary Design
 
 ## Focus on problem not on the solution
+trying not to be biased by solutions already known
 
 → Problem → Solution → Implementation
 
@@ -13,7 +14,7 @@
 * Knowledge
 * Experience
 * Leads fast to solutions
-* Problem: biases (this context != the previous contexts)
+* **Problem: biases** (this context != the previous contexts)
 * Focus on context. ? Is this context similar or identical to the one I previously knew ?
 
 ### 2. Intellect → Evolutionary design is interesting
@@ -25,6 +26,8 @@
 
 **Exercise your intellect so that you can have better instinct in the future.**
 
+Dierks recommendation: [Can Architecture Emerge?](http://wiki.c2.com/?CanAnArchitectureEmerge)
+
 ## Inductive vs Deductive Evolutionary Design
 Adi Bolboacă on Evolutionary Design: Inductive vs Deductive approaches written by Cyrille Martraire https://medium.com/@cyrillemartraire/adrian-bolboaca-on-evolutionary-design-inductive-vs-deductive-approaches-a7cead4bdd20
 
@@ -34,4 +37,4 @@ Adi Bolboacă on Evolutionary Design: Inductive vs Deductive approaches written 
 Kata
 * [Rock Paper Scissors](https://en.wikipedia.org/wiki/Rock-paper-scissors)
 * in Scala, Gregor's machine
-* TODO repo
+* [Code](https://github.com/codecop/Functional-TDD-Workshop-2/tree/master/fp-emergent-design)
