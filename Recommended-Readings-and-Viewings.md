@@ -10,3 +10,6 @@
 * [Regex HTML](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags#1732454)
 * [Logitech Spotlight](http://amzn.to/2E5RlG5)
 * [Jim Weirich VIM refactorings for FP](https://youtu.be/rDxUU8OepQQ?t=998)
+* [Thinking fast and slow by Daniel Kahneman ](http://amzn.to/2BslFaZ)
+* [Can Architecture Emerge?](http://wiki.c2.com/?CanAnArchitectureEmerge)
+* [Architectural Katas](https://archkatas.herokuapp.com/)
