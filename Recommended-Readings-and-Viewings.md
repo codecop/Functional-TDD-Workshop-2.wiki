@@ -13,3 +13,6 @@
 * [Thinking fast and slow by Daniel Kahneman ](http://amzn.to/2BslFaZ)
 * [Can Architecture Emerge?](http://wiki.c2.com/?CanAnArchitectureEmerge)
 * [Architectural Katas](https://archkatas.herokuapp.com/)
+* [Quora - TDD in a functional language](https://www.quora.com/Does-TDD-make-sense-in-a-functional-language)
+* [Kent Beck on TDD in FP](https://www.facebook.com/notes/kent-beck/functional-tdd-a-clash-of-cultures/472392329460303/)
+* [TDD with Haskell](https://mail.haskell.org/pipermail/beginners/2010-January/003221.html)
